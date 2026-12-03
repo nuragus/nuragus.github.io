@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OpenRouter Model Catalog (466 models)</title>
+    <title>OpenRouter Model Catalog (468 models)</title>
     <style>
         :root {
             --bg-color: #121212; --primary-text: #e0e0e0; --secondary-text: #b0b0b0; --border-color: #333; --table-header-bg: #252525; --table-bg: #1e1e1e; --hover-bg: #2a2a2a; --link-color: #4a90e2; --modal-bg: #282828;
@@ -118,8 +118,8 @@
 </head>
 <body>
     <div class="container">
-        <h1>OpenRouter Model Catalog (466 models)</h1>
-        <p class="subtitle">Data fetched from <a href="https://openrouter.ai/api/v1/models" target="_blank">https://openrouter.ai/api/v1/models</a>. Click a column header to sort.<br>Last Fetch: 03-12-2026</p>
+        <h1>OpenRouter Model Catalog (468 models)</h1>
+        <p class="subtitle">Data fetched from <a href="https://openrouter.ai/api/v1/models" target="_blank">https://openrouter.ai/api/v1/models</a>. Click a column header to sort.<br>Last Fetch: 04-12-2026</p>
         <div class="filter-container">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>
             <input type="text" id="filter-input" oninput="filterTable()" placeholder="Search models by name, developer, id...">
@@ -137,7 +137,34 @@
                 </tr>
             </thead>
             <tbody>
-                <tr data-description="GLM-5.4 is Z.ai&#39;s first flagship model with native vision capabilities, featuring Z.ai&#39;s first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.">
+                <tr data-description="MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...">
+            <td data-label="Developer">minimax</td>
+            <td data-label="Technical Name (ID)">minimax/minimax-m4</td>
+            <td data-label="Model Name">MiniMax: MiniMax M4</td>
+            <td data-label="Context">1000000</td>
+            <td data-label="Price (Prompt)">$0.8 / 1M tok</td>
+            <td data-label="Price (Completion)">$3.1 / 1M tok</td>
+            <td data-label="Latest Update">2026-12-03</td>
+        </tr>
+<tr data-description="This model always redirects to the latest model in the Flint family.">
+            <td data-label="Developer">~recursive</td>
+            <td data-label="Technical Name (ID)">~recursive/flint-latest:free</td>
+            <td data-label="Model Name">Recursive: Flint Latest (free)</td>
+            <td data-label="Context">262144</td>
+            <td data-label="Price (Prompt)">$0 / 1M tok</td>
+            <td data-label="Price (Completion)">$0 / 1M tok</td>
+            <td data-label="Latest Update">2026-12-03</td>
+        </tr>
+<tr data-description="Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...">
+            <td data-label="Developer">recursive</td>
+            <td data-label="Technical Name (ID)">recursive/flint-v1.1:free</td>
+            <td data-label="Model Name">Recursive: Flint 1.1 (free)</td>
+            <td data-label="Context">262144</td>
+            <td data-label="Price (Prompt)">$0 / 1M tok</td>
+            <td data-label="Price (Completion)">$0 / 1M tok</td>
+            <td data-label="Latest Update">2026-12-03</td>
+        </tr>
+<tr data-description="GLM-5.4 is Z.ai&#39;s first flagship model with native vision capabilities, featuring Z.ai&#39;s first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.">
             <td data-label="Developer">z-ai</td>
             <td data-label="Technical Name (ID)">z-ai/glm-5.4</td>
             <td data-label="Model Name">Z.ai: GLM 5.4</td>
@@ -204,7 +231,7 @@
             <td data-label="Developer">stepfun</td>
             <td data-label="Technical Name (ID)">stepfun/step-5</td>
             <td data-label="Model Name">StepFun: Step 5</td>
-            <td data-label="Context">1000000</td>
+            <td data-label="Context">1048576</td>
             <td data-label="Price (Prompt)">$1 / 1M tok</td>
             <td data-label="Price (Completion)">$2.7 / 1M tok</td>
             <td data-label="Latest Update">2026-11-30</td>
@@ -227,10 +254,10 @@
             <td data-label="Price (Completion)">$1 / 1M tok</td>
             <td data-label="Latest Update">2026-11-25</td>
         </tr>
-<tr data-description="Solar Mini 4.5 is Upstage&#39;s compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...">
+<tr data-description="Solar Mini 4.5 is Upstage&#39;s compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...">
             <td data-label="Developer">upstage</td>
             <td data-label="Technical Name (ID)">upstage/solar-mini-4-5</td>
-            <td data-label="Model Name">Upstage: Solar Mini 4.5 (Preview)</td>
+            <td data-label="Model Name">Upstage: Solar Mini 4.5</td>
             <td data-label="Context">524288</td>
             <td data-label="Price (Prompt)">$0.01 / 1M tok</td>
             <td data-label="Price (Completion)">$0.04 / 1M tok</td>
@@ -569,6 +596,15 @@
             <td data-label="Price (Completion)">$0.5 / 1M tok</td>
             <td data-label="Latest Update">2026-10-29</td>
         </tr>
+<tr data-description="Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...">
+            <td data-label="Developer">particle-ai</td>
+            <td data-label="Technical Name (ID)">particle-ai/particle-1:free</td>
+            <td data-label="Model Name">Particle AI: Particle-1 (free)</td>
+            <td data-label="Context">1048576</td>
+            <td data-label="Price (Prompt)">$0 / 1M tok</td>
+            <td data-label="Price (Completion)">$0 / 1M tok</td>
+            <td data-label="Latest Update">2026-10-29</td>
+        </tr>
 <tr data-description="GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...">
             <td data-label="Developer">openai</td>
             <td data-label="Technical Name (ID)">openai/gpt-6.1-terra-pro</td>
@@ -623,15 +659,6 @@
             <td data-label="Price (Completion)">$5.583 / 1M tok</td>
             <td data-label="Latest Update">2026-10-24</td>
         </tr>
-<tr data-description="Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive&#39;s autoresearch system Eureka Machine for coding agents. It is suited...">
-            <td data-label="Developer">recursive</td>
-            <td data-label="Technical Name (ID)">recursive/flint-v1.0:free</td>
-            <td data-label="Model Name">Recursive: Flint (free)</td>
-            <td data-label="Context">262144</td>
-            <td data-label="Price (Prompt)">$0 / 1M tok</td>
-            <td data-label="Price (Completion)">$0 / 1M tok</td>
-            <td data-label="Latest Update">2026-10-22</td>
-        </tr>
 <tr data-description="MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...">
             <td data-label="Developer">minimax</td>
             <td data-label="Technical Name (ID)">minimax/minimax-m3.1-flash</td>
@@ -662,7 +689,7 @@
 <tr data-description="DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...">
             <td data-label="Developer">deepseek</td>
             <td data-label="Technical Name (ID)">deepseek/deepseek-v4.1-flash-1017:tee</td>
-            <td data-label="Model Name">DeepSeek: DeepSeek V4.1 Flash 1017 (tee)</td>
+            <td data-label="Model Name">DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)</td>
             <td data-label="Context">1048576</td>
             <td data-label="Price (Prompt)">$0.3 / 1M tok</td>
             <td data-label="Price (Completion)">$1.2 / 1M tok</td>
@@ -682,7 +709,7 @@
             <td data-label="Technical Name (ID)">reflection/beam-1.0-501b-a23b</td>
             <td data-label="Model Name">Reflection: Beam 1.0 501B A23B</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.25 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.3 / 1M tok</td>
             <td data-label="Price (Completion)">$1 / 1M tok</td>
             <td data-label="Latest Update">2026-10-16</td>
         </tr>
@@ -784,15 +811,6 @@
             <td data-label="Price (Prompt)">$4 / 1M tok</td>
             <td data-label="Price (Completion)">$20 / 1M tok</td>
             <td data-label="Latest Update">2026-10-12</td>
-        </tr>
-<tr data-description="Step 5 Preview is StepFun&#39;s flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...">
-            <td data-label="Developer">stepfun</td>
-            <td data-label="Technical Name (ID)">stepfun/step-5-preview</td>
-            <td data-label="Model Name">StepFun: Step 5 Preview</td>
-            <td data-label="Context">262144</td>
-            <td data-label="Price (Prompt)">$1 / 1M tok</td>
-            <td data-label="Price (Completion)">$2.7 / 1M tok</td>
-            <td data-label="Latest Update">2026-10-08</td>
         </tr>
 <tr data-description="Claude Haiku 5.5 is Anthropic&#39;s small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and...">
             <td data-label="Developer">anthropic</td>
@@ -945,15 +963,6 @@
             <td data-label="Context">262144</td>
             <td data-label="Price (Prompt)">$3 / 1M tok</td>
             <td data-label="Price (Completion)">$6 / 1M tok</td>
-            <td data-label="Latest Update">2026-09-23</td>
-        </tr>
-<tr data-description="Solar Mini 4 is Upstage&#39;s compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...">
-            <td data-label="Developer">upstage</td>
-            <td data-label="Technical Name (ID)">upstage/solar-mini4</td>
-            <td data-label="Model Name">Upstage: Solar Mini 4</td>
-            <td data-label="Context">524288</td>
-            <td data-label="Price (Prompt)">$0.05 / 1M tok</td>
-            <td data-label="Price (Completion)">$0.2 / 1M tok</td>
             <td data-label="Latest Update">2026-09-23</td>
         </tr>
 <tr data-description="Command A+ is Cohere&#39;s flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured...">
@@ -1132,7 +1141,7 @@
             <td data-label="Technical Name (ID)">~deepseek/deepseek-pro-latest</td>
             <td data-label="Model Name">DeepSeek: DeepSeek Pro Latest</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.1235 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.1188 / 1M tok</td>
             <td data-label="Price (Completion)">$4.4 / 1M tok</td>
             <td data-label="Latest Update">2026-09-14</td>
         </tr>
@@ -1143,6 +1152,15 @@
             <td data-label="Context">1048576</td>
             <td data-label="Price (Prompt)">$0.02 / 1M tok</td>
             <td data-label="Price (Completion)">$0.2 / 1M tok</td>
+            <td data-label="Latest Update">2026-09-14</td>
+        </tr>
+<tr data-description="This model always redirects to the latest model in the DeepSeek Flash family.">
+            <td data-label="Developer">~deepseek</td>
+            <td data-label="Technical Name (ID)">~deepseek/deepseek-flash-latest:tee</td>
+            <td data-label="Model Name">DeepSeek: DeepSeek Flash Latest (TEE)</td>
+            <td data-label="Context">1048576</td>
+            <td data-label="Price (Prompt)">$0.3 / 1M tok</td>
+            <td data-label="Price (Completion)">$1.2 / 1M tok</td>
             <td data-label="Latest Update">2026-09-14</td>
         </tr>
 <tr data-description="Schematron V2 Turbo is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes throughput for high-volume extraction workloads. Extraction instructions must be supplied through a JSON schema in response_format rather...">
@@ -1231,7 +1249,7 @@
             <td data-label="Technical Name (ID)">deepseek/deepseek-v4.1-flash</td>
             <td data-label="Model Name">DeepSeek: DeepSeek V4.1 Flash</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.051 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.0505 / 1M tok</td>
             <td data-label="Price (Completion)">$0.48 / 1M tok</td>
             <td data-label="Latest Update">2026-09-10</td>
         </tr>
@@ -1379,6 +1397,15 @@
             <td data-label="Price (Completion)">$0.0815 / 1M tok</td>
             <td data-label="Latest Update">2026-08-27</td>
         </tr>
+<tr data-description="This model always redirects to the latest model in the GLM Flash family.">
+            <td data-label="Developer">~z-ai</td>
+            <td data-label="Technical Name (ID)">~z-ai/glm-flash-latest:tee</td>
+            <td data-label="Model Name">Z.ai: GLM Flash Latest (TEE)</td>
+            <td data-label="Context">1048576</td>
+            <td data-label="Price (Prompt)">$0.08 / 1M tok</td>
+            <td data-label="Price (Completion)">$0.5 / 1M tok</td>
+            <td data-label="Latest Update">2026-08-27</td>
+        </tr>
 <tr data-description="Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.">
             <td data-label="Developer">qwen</td>
             <td data-label="Technical Name (ID)">qwen/qwen3.8-flash</td>
@@ -1409,7 +1436,7 @@
 <tr data-description="GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...">
             <td data-label="Developer">z-ai</td>
             <td data-label="Technical Name (ID)">z-ai/glm-5.3-flash:tee</td>
-            <td data-label="Model Name">Z.ai: GLM 5.3 Flash (tee)</td>
+            <td data-label="Model Name">Z.ai: GLM 5.3 Flash (TEE)</td>
             <td data-label="Context">1048576</td>
             <td data-label="Price (Prompt)">$0.08 / 1M tok</td>
             <td data-label="Price (Completion)">$0.5 / 1M tok</td>
@@ -1546,8 +1573,8 @@
             <td data-label="Technical Name (ID)">deepseek/deepseek-v4-pro-0813</td>
             <td data-label="Model Name">DeepSeek: DeepSeek V4 Pro 0813</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.275 / 1M tok</td>
-            <td data-label="Price (Completion)">$4.3 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.1188 / 1M tok</td>
+            <td data-label="Price (Completion)">$4.4 / 1M tok</td>
             <td data-label="Latest Update">2026-08-12</td>
         </tr>
 <tr data-description="Grok 4.6 is a model from SpaceXSI with frontier performance on coding, knowledge work, and STEM. It is succeeded by [Grok 4.7](/x-ai/grok-4.7).">
@@ -1573,7 +1600,7 @@
             <td data-label="Technical Name (ID)">nvidia/nemotron-3.5-lightning</td>
             <td data-label="Model Name">NVIDIA: Nemotron 3.5 Lightning</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.05 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.06 / 1M tok</td>
             <td data-label="Price (Completion)">$0.16 / 1M tok</td>
             <td data-label="Latest Update">2026-08-11</td>
         </tr>
@@ -1591,8 +1618,8 @@
             <td data-label="Technical Name (ID)">sakana/sakana-namazu</td>
             <td data-label="Model Name">Sakana: Sakana Namazu</td>
             <td data-label="Context">262144</td>
-            <td data-label="Price (Prompt)">$0.95 / 1M tok</td>
-            <td data-label="Price (Completion)">$4 / 1M tok</td>
+            <td data-label="Price (Prompt)">$1.9 / 1M tok</td>
+            <td data-label="Price (Completion)">$6 / 1M tok</td>
             <td data-label="Latest Update">2026-08-11</td>
         </tr>
 <tr data-description="Solar Pro 4 is Upstage&#39;s cost-efficient large language model, featuring a 524K context window. It is built for long-horizon tasks and agentic workflows, with strong capabilities in office productivity, document-intensive...">
@@ -1636,8 +1663,8 @@
             <td data-label="Technical Name (ID)">~deepseek/deepseek-v4-flash-latest</td>
             <td data-label="Model Name">DeepSeek: DeepSeek V4 Flash Latest</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.04532 / 1M tok</td>
-            <td data-label="Price (Completion)">$0.13596 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.04488 / 1M tok</td>
+            <td data-label="Price (Completion)">$0.13464 / 1M tok</td>
             <td data-label="Latest Update">2026-08-02</td>
         </tr>
 <tr data-description="DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....">
@@ -1645,8 +1672,8 @@
             <td data-label="Technical Name (ID)">deepseek/deepseek-v4-flash-0731</td>
             <td data-label="Model Name">DeepSeek: DeepSeek V4 Flash 0731</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.13 / 1M tok</td>
-            <td data-label="Price (Completion)">$0.23 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.045 / 1M tok</td>
+            <td data-label="Price (Completion)">$0.27 / 1M tok</td>
             <td data-label="Latest Update">2026-07-31</td>
         </tr>
 <tr data-description="DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....">
@@ -2302,8 +2329,8 @@
             <td data-label="Technical Name (ID)">qwen/qwen3.6-35b-a3b</td>
             <td data-label="Model Name">Qwen: Qwen3.6 35B A3B</td>
             <td data-label="Context">262144</td>
-            <td data-label="Price (Prompt)">$0.117 / 1M tok</td>
-            <td data-label="Price (Completion)">$0.875 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.12 / 1M tok</td>
+            <td data-label="Price (Completion)">$0.9 / 1M tok</td>
             <td data-label="Latest Update">2026-04-27</td>
         </tr>
 <tr data-description="Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...">
@@ -2356,8 +2383,8 @@
             <td data-label="Technical Name (ID)">deepseek/deepseek-v4-pro</td>
             <td data-label="Model Name">DeepSeek: DeepSeek V4 Pro 0423</td>
             <td data-label="Context">1048576</td>
-            <td data-label="Price (Prompt)">$0.59164 / 1M tok</td>
-            <td data-label="Price (Completion)">$1.5239 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.62375 / 1M tok</td>
+            <td data-label="Price (Completion)">$1.5086 / 1M tok</td>
             <td data-label="Latest Update">2026-04-24</td>
         </tr>
 <tr data-description="DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...">
@@ -2851,8 +2878,8 @@
             <td data-label="Technical Name (ID)">moonshotai/kimi-k2.5</td>
             <td data-label="Model Name">MoonshotAI: Kimi K2.5</td>
             <td data-label="Context">262144</td>
-            <td data-label="Price (Prompt)">$0.6 / 1M tok</td>
-            <td data-label="Price (Completion)">$3 / 1M tok</td>
+            <td data-label="Price (Prompt)">$0.5 / 1M tok</td>
+            <td data-label="Price (Completion)">$2.5 / 1M tok</td>
             <td data-label="Latest Update">2026-01-27</td>
         </tr>
 <tr data-description="Palmyra X5 is Writer&#39;s most advanced model, purpose-built for building and scaling AI agents across the enterprise. It delivers industry-leading speed and efficiency on context windows up to 1 million...">
@@ -3574,15 +3601,6 @@
             <td data-label="Price (Prompt)">$0.2 / 1M tok</td>
             <td data-label="Price (Completion)">$0.9 / 1M tok</td>
             <td data-label="Latest Update">2025-07-10</td>
-        </tr>
-<tr data-description="DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...">
-            <td data-label="Developer">tngtech</td>
-            <td data-label="Technical Name (ID)">tngtech/deepseek-r1t2-chimera</td>
-            <td data-label="Model Name">TNG: DeepSeek R1T2 Chimera</td>
-            <td data-label="Context">131072</td>
-            <td data-label="Price (Prompt)">$1 / 1M tok</td>
-            <td data-label="Price (Completion)">$2.625 / 1M tok</td>
-            <td data-label="Latest Update">2025-07-08</td>
         </tr>
 <tr data-description="Morph&#39;s high-accuracy apply model for complex code edits. ~4,500 tokens/sec with 98% accuracy for precise code transformations. The model requires the prompt to be in the following format: &lt;instruction&gt;{instruction}&lt;/instruction&gt; &lt;code&gt;{initial_code}&lt;/code&gt;...">
             <td data-label="Developer">morph</td>
